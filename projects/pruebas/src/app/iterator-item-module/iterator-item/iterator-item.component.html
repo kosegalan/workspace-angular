@@ -1,0 +1,15 @@
+<div #scrollContainer class="items-container">
+  @for (item of visiblesItems(); track item.id) {
+    <p class="item">{{ item.value }}</p>
+  }
+  @if (responsiveMobile()) {
+    <button (click)="showNextPage()">Show more</button>
+  }
+</div>
+
+@if (!responsiveMobile()) {
+  <button [disabled]="isFirstSlide()" (click)="showPrevPage()">
+    Prev page
+  </button>
+  <button [disabled]="isLastSlide()" (click)="showNextPage()">Next page</button>
+}

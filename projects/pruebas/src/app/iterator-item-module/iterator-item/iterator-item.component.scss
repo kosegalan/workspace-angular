@@ -1,0 +1,11 @@
+.items-container {
+  height: 400px;
+  width: 400px;
+  overflow: auto;
+
+  .item {
+    padding: 10px;
+    font-size: xx-large;
+    background-color: aqua;
+  }
+}
