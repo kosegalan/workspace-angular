@@ -1,0 +1,33 @@
+.chat__container {
+  height: 100%;
+  display: grid;
+  grid-template-columns: 1fr; /* Dos columnas: sidebar más pequeña */
+  grid-template-rows: 1fr 3fr 1fr; /* Tres filas: header, contenido, footer */
+  gap: 10px; /* Espaciado entre filas y columnas */
+  
+  // Definimos las áreas del grid
+  grid-template-areas:
+    "header"
+    "messages"
+    "footer";
+
+  .chat__header {
+    grid-area: header;
+    background-color: rgb(29, 62, 245);
+  }
+  .chat__messages {
+    grid-area: messages;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow-y: auto;  
+  }
+  .chat__footer {
+    grid-area: footer;
+  }
+
+}

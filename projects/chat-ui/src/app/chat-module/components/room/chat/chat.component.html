@@ -1,0 +1,10 @@
+@for (msg of messages(); track msg.id) {
+  <div
+    appVisibleInScroll
+    [scrollContainer]="scrollContainer"
+    [(channel)]="messagesStates"
+    class="message">
+    <span class="message__sender">{{ msg.sender }}</span>
+    <span class="message__content">{{ msg.content }}</span>
+  </div>
+}

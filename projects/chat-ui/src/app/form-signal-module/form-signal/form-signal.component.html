@@ -1,0 +1,15 @@
+<div class="container">
+  @for (item of buildForm; track item.id) {
+    <mat-radio-group
+      appReactiveForm
+      [valid]="item.valid()"
+      [(ngModel)]="item.value"
+      aria-label="Select an option">
+      <mat-radio-button value="1">Option 1</mat-radio-button>
+      <mat-radio-button value="2">Option 2</mat-radio-button>
+    </mat-radio-group>
+  }
+</div>
+
+<p>{{ computedValid() }}</p>
+<p>{{ computedStates() | json }}</p>

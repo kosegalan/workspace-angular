@@ -1,0 +1,8 @@
+<div class="chat__container">
+  <div class="chat__header"></div>
+  <app-chat class="chat__messages" [messages]="sessionMessages()"></app-chat>
+  <div class="chat__footer">
+    <app-input-chat (messageEmit)="addMessage($event)"></app-input-chat>
+    <button (click)="goUnVisited()">Click me!</button>
+  </div>
+</div>

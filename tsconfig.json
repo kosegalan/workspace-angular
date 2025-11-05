@@ -28,5 +28,19 @@
     "strictInjectionParameters": true,
     "strictInputAccessModifiers": true,
     "strictTemplates": true
-  }
+  },
+  "references": [
+    {
+      "path": "./projects/chat-ui/tsconfig.app.json"
+    },
+    {
+      "path": "./projects/chat-ui/tsconfig.spec.json"
+    },
+    {
+      "path": "./projects/custom-design/tsconfig.app.json"
+    },
+    {
+      "path": "./projects/custom-design/tsconfig.spec.json"
+    }
+  ]
 }

@@ -1,0 +1,23 @@
+<div class="wrapper-bipolar-likert" [class.selected]="value()">
+  <div class="first-question question-container">
+    <p class="question">{{ bipolarLikert().firstQuestion }}</p>
+  </div>
+
+  <div class="options-list">
+    <mat-radio-group class="options-list-iterator" [(ngModel)]="value">
+      @for (opt of bipolarLikert().options; track $index) {
+        <div
+          class="custom-radio"
+          [ngClass]="buttonsClass()[$index]"
+          [class.selected]="opt === value()">
+          <label class="custom-label">{{ opt }}</label>
+          <mat-radio-button [value]="opt"></mat-radio-button>
+        </div>
+      }
+    </mat-radio-group>
+  </div>
+
+  <div class="second-question question-container">
+    <p class="question">{{ bipolarLikert().secondQuestion }}</p>
+  </div>
+</div>
